@@ -1,0 +1,29 @@
+<!doctype html>
+<!-- Source of pad-layout.png (used in the README). Rebuild with docs/build-image.sh -->
+<html lang="en"><head><meta charset="utf-8"><title>Launchkey Seq pad layout</title>
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; padding: 16px 16px; background: #fff; font: 10pt/1.4 -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; width: 860px; }
+.panel { background: #1d1f24; color: #fff; border-radius: 10px; padding: 18px; }
+.grid { display: grid; grid-template-columns: 70px repeat(8, 1fr) 70px; gap: 8px; text-align: center; }
+.pot, .pad, .btn { display: flex; flex-direction: column; justify-content: center; align-items: center; font-size: 9pt; }
+.pot { width: 52px; height: 52px; border: 2px solid #9aa0ab; border-radius: 50%; justify-self: center; }
+.pot b, .pad b { font-size: 12pt; }
+.pad { height: 46px; border: 1px solid #6b707b; border-radius: 5px; }
+.btn { height: 46px; background: #3a3e47; border-radius: 5px; }
+.accent { background: #e8861a; } .mode { background: #3f7ee8; border-color: #3f7ee8; }
+.names { font-size: 9pt; color: #cfd3da; margin: 4px 0 12px; }
+.cap { color: #cfd3da; font-size: 9pt; margin-top: 12px; text-align: center; }
+</style></head><body>
+<div class="panel">
+<div class="grid">
+<span></span><div class="pot"><b>1</b></div><div class="pot"><b>2</b></div><div class="pot"><b>3</b></div><div class="pot"><b>4</b></div><div class="pot"><b>5</b></div><div class="pot"><b>6</b></div><div class="pot"><b>7</b></div><div class="pot"><b>8</b></div><span></span>
+</div>
+<div class="grid names"><span></span><span>Velocity</span><span>Accent</span><span>Swing</span><span>Length</span><span>Chance</span><span>Steps</span><span>Page</span><span>Bars</span><span></span></div>
+<div class="grid">
+<div class="btn">▲ drum</div><div class="pad"><b>1</b></div><div class="pad"><b>2</b></div><div class="pad"><b>3</b></div><div class="pad"><b>4</b></div><div class="pad"><b>5</b></div><div class="pad"><b>6</b></div><div class="pad"><b>7</b></div><div class="pad"><b>8</b></div><div class="btn accent">► accent</div>
+<div class="btn">▼ drum</div><div class="pad"><b>9</b></div><div class="pad"><b>10</b></div><div class="pad"><b>11</b></div><div class="pad"><b>12</b></div><div class="pad mode"><b>13</b>Shift +</div><div class="pad"><b>14</b></div><div class="pad"><b>15</b></div><div class="pad"><b>16</b></div><span></span>
+</div>
+<div class="cap">Pots 1–8 sit above the pads, and pads 1–16 are the steps. To start step mode, hold Shift and press the blue pad.</div>
+</div>
+</body></html>

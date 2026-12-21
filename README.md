@@ -45,6 +45,10 @@ On Windows, download this repo, copy the `Launchkey_MK3_Step` folder to
 
 To leave, tap **Shift** on its own, or pick another pad mode.
 
+### The layout in step mode
+
+![Launchkey Seq layout: pots 1-8 above 16 step pads, with the drum arrows on the left and the accent button on the right](docs/pad-layout.png)
+
 ### Pads and buttons
 
 | Do this | What happens |
