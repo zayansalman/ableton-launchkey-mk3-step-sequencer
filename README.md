@@ -123,6 +123,10 @@ python3.11 -m unittest discover tests
   `python3 tests/live/run_live_test.py`, then `./install.sh` again to remove the test hook. It adds
   and removes a test track and mutes the master while it runs.
 
+## Support
+
+Free and open source. If it helps your music, you can [buy me a coffee](https://buymeacoffee.com/zayansalman) or [send a tip via PayPal](https://www.paypal.me/zayankhan).
+
 ## License
 
 MIT, see [LICENSE](LICENSE). Issues and pull requests are welcome.
