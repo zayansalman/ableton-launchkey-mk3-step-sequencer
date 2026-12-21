@@ -1,0 +1,54 @@
+name: Bug report
+description: Something doesn't work as the user guide says
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for helping. The more detail here, the faster it gets fixed.
+  - type: input
+    id: version
+    attributes:
+      label: Launchkey Seq version
+      description: The release you downloaded, e.g. 1.0.0
+    validations:
+      required: true
+  - type: input
+    id: live
+    attributes:
+      label: Ableton Live version
+      placeholder: "12.4"
+    validations:
+      required: true
+  - type: dropdown
+    id: size
+    attributes:
+      label: Launchkey MK3 size
+      options: ["25", "37", "49", "61", "88"]
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options: [macOS, Windows]
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What did you do?
+      description: Step by step, starting from selecting the track.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Live's log (optional)
+      description: Paste any lines that mention Launchkey Seq from Live's Log.txt.
+      render: text
