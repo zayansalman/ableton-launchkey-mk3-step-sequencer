@@ -10,15 +10,15 @@ Launchkey MK3 script does, plus a 16-step drum sequencer on the pads (like the L
 ### What you need
 
 - Ableton Live 12 (tested with 12.4)
-- Novation Launchkey MK3 (tested with the 37-key model)
+- Novation Launchkey MK3 (tested on the 37-key model; a user also reports it working on the 88-key)
 
 ### 1. Install
 
 On macOS:
 
 ```bash
-git clone https://github.com/zayansalman/launchkey-mk3-step.git
-cd launchkey-mk3-step
+git clone https://github.com/zayansalman/ableton-launchkey-mk3-step-sequencer.git
+cd ableton-launchkey-mk3-step-sequencer
 ./install.sh
 ```
 
@@ -33,6 +33,14 @@ On Windows, download this repo, copy the `Launchkey_MK3_Step` folder to
    - Control Surface: **Launchkey Seq**
    - Input: **Launchkey MK3 37 (LKMK3 DAW Out)**
    - Output: **Launchkey MK3 37 (LKMK3 DAW In)**
+
+Use **Launchkey Seq** instead of the stock Launchkey MK3 script, not as well as it. It does
+everything the stock script does, so you lose nothing. Leave the Track, Sync, Remote and MPE
+settings as you had them.
+
+Port names depend on your model and system. On a 88-key MK3 (Windows) the two ports show up as
+**MIDIIN2 (LKMK3 MIDI)** and **MIDIOUT2 (LKMK3 MIDI)**. Pick the second input and output of your
+Launchkey, the same ones the stock script uses.
 
 ### 3. Make your first beat
 
@@ -100,6 +108,7 @@ The pots jump to their physical position as soon as you turn them.
 
 ### Good to know
 
+- Step mode uses Custom Mode 1, so it replaces anything you had mapped to that pad.
 - Live's Undo works on everything the sequencer does.
 - Holding Device Select or using the **…** button returns to the sequencer afterwards.
 - Swing keeps hits on the beat and the "and" on the grid. A hit swung into the next one of the
