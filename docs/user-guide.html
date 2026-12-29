@@ -34,8 +34,8 @@ tr, .keep { break-inside: avoid; }
 
 <h2>1. Install (once)</h2>
 <p>macOS:</p>
-<pre>git clone https://github.com/zayansalman/launchkey-mk3-step.git
-cd launchkey-mk3-step
+<pre>git clone https://github.com/zayansalman/ableton-launchkey-mk3-step-sequencer.git
+cd ableton-launchkey-mk3-step-sequencer
 ./install.sh</pre>
 <p>Windows: download the repo, copy the <code>Launchkey_MK3_Step</code> folder to
 <code>Documents\Ableton\User Library\Remote Scripts</code> and rename it <code>Launchkey_Seq</code>.</p>
@@ -47,11 +47,16 @@ cd launchkey-mk3-step
 <li>In the Launchkey's row set Control Surface to <b>Launchkey Seq</b>, Input to
 <b>Launchkey MK3 37 (LKMK3 DAW Out)</b> and Output to <b>Launchkey MK3 37 (LKMK3 DAW In)</b>.</li>
 </ol>
+<p><b>Different port names?</b> They depend on your model and system. One 88-key user has <b>MIDIIN2 (LKMK3 MIDI)</b>
+and <b>MIDIOUT2 (LKMK3 MIDI)</b>. Pick the same ports the stock script uses.</p>
+<p><b>Use Launchkey Seq instead of the stock Launchkey MK3 script, not both.</b> It does everything the stock script
+does. Leave the Track, Sync, Remote and MPE settings as you had them.</p>
 
 <h2>3. Make your first beat</h2>
 <ol>
 <li>In Session View, select a MIDI track with a Drum Rack.</li>
-<li>Hold <b>Shift</b> and press the <b>5th pad on the bottom row</b>. The screen shows <i>Step Sequencer</i>.</li>
+<li>Hold <b>Shift</b> and press the <b>5th pad on the bottom row</b>. The screen shows <i>Step Sequencer</i>.
+This pad is Custom Mode 1, so step mode replaces anything you had mapped there.</li>
 <li>Tap pads to add hits. The first tap on an empty slot creates a one-bar clip.</li>
 <li>Press <b>Play</b> in Live and launch the clip if it isn't already playing.</li>
 <li>Press <b>▲</b> or <b>▼</b> to move to another drum, and keep tapping.</li>
